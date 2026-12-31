@@ -1,0 +1,12 @@
+- [Home](/)
+- **Mods**
+  - [Alien Meteor](alien-meteor/)
+  - [Installation](alien-meteor/installation)
+  - [The Meteor](alien-meteor/the-meteor)
+  - [Watches and Colors](alien-meteor/watches-and-colors)
+  - [Commands](alien-meteor/commands)
+- **Modpacks**
+  - [Yoshi Omnicraft](modpacks/omnicraft)
+  - [Yoshi Omnicraft Lite](modpacks/omnicraft-lite)
+- **Resource Packs**
+  - [Coming soon](resource-packs/)
